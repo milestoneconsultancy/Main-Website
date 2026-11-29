@@ -132,7 +132,7 @@ Regards,
 
                 <div className="relative z-10 space-y-6">
                   <div>
-                    <span className="inline-block rounded-full bg-white/10 px-3 py-1 text-[11px] font-semibold text-[color:var(--color-brand-orange)] backdrop-blur-xs">
+                    <span className="inline-block rounded-full bg-white/10 px-3 py-1 text-[11px] font-semibold text-[color:var(--color-brand-orange)]">
                       Official Application
                     </span>
                     <h2 className="mt-3 font-display text-2xl font-bold leading-tight">

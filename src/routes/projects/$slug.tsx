@@ -160,10 +160,7 @@ function ProjectDetailPage() {
               {/* Badges */}
               <div className="flex flex-wrap items-center gap-2.5 mb-4">
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-800 border border-emerald-200/80">
-                  <span
-                    className="h-2 w-2 rounded-full bg-emerald-500 animate-pulse"
-                    aria-hidden="true"
-                  />
+                  <span className="h-2 w-2 rounded-full bg-emerald-500" aria-hidden="true" />
                   {project.status === "ongoing"
                     ? "Ongoing Project"
                     : project.status === "completed"

@@ -174,16 +174,34 @@
 @keyframes page-in {
   from {
     opacity: 0;
-    transform: translateY(10px);
   }
 }
 
+/* Opacity only: a pure cross-fade stays on the compositor and never stutters,
+   and the sections' own entrance animations supply the movement. */
 ::view-transition-old(root) {
-  animation: page-out 140ms ease-out both;
+  animation: page-out 120ms ease-out both;
 }
 
 ::view-transition-new(root) {
-  animation: page-in 320ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: page-in 220ms ease-out both;
+}
+
+/* ============================================
+   SMOOTH SCROLL (Lenis)
+   While Lenis drives the wheel, native smooth scrolling must be off or the two fight.
+============================================ */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+html.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
 }
 
 /* The sticky header is shared by every page, so it should not fade with the content. */

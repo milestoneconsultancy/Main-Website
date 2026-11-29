@@ -36,10 +36,8 @@ export function Navbar() {
   return (
     <header
       className={cn(
-        "sticky top-0 z-50 w-full transition-all duration-300",
-        scrolled
-          ? "bg-white/85 backdrop-blur-md border-b border-border shadow-[var(--shadow-soft)]"
-          : "bg-white/60 backdrop-blur-sm",
+        "sticky top-0 z-50 w-full border-b bg-white transition-[box-shadow,border-color] duration-300",
+        scrolled ? "border-border shadow-[var(--shadow-soft)]" : "border-transparent",
       )}
     >
       {/* Full width container with minimal padding */}

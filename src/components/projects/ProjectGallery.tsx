@@ -67,7 +67,7 @@ export function ProjectGallery({ images, projectTitle }: ProjectGalleryProps) {
         </AnimatePresence>
 
         {/* Counter Overlay */}
-        <div className="absolute top-4 right-4 z-10 rounded-full bg-black/70 px-3 py-1 text-xs font-semibold tracking-wider text-white backdrop-blur-md">
+        <div className="absolute top-4 right-4 z-10 rounded-full bg-black/70 px-3 py-1 text-xs font-semibold tracking-wider text-white">
           {formattedCounter}
         </div>
 

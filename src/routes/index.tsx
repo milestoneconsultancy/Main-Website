@@ -210,7 +210,7 @@ function HomePage() {
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
-              className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 backdrop-blur px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.2em]"
+              className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/15 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.2em]"
             >
               <span className="h-1.5 w-1.5 rounded-full bg-[color:var(--color-brand-orange)]" />
               Project Management Consultancy
@@ -276,7 +276,7 @@ function HomePage() {
         </div>
 
         <div
-          className="absolute bottom-0 left-0 right-0 border-t border-white/10 bg-[color:var(--color-brand-navy)]/60 backdrop-blur"
+          className="absolute bottom-0 left-0 right-0 border-t border-white/10 bg-[color:var(--color-brand-navy)]/85"
           aria-hidden="true"
         >
           <div className="container-page grid grid-cols-2 md:grid-cols-4 divide-x divide-white/10">

@@ -140,7 +140,7 @@ function ProjectsListingPage() {
             className="max-w-3xl"
           >
             {/* Eyebrow */}
-            <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.18em] backdrop-blur-md">
+            <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.18em]">
               <span
                 className="h-1.5 w-1.5 rounded-full bg-[color:var(--color-brand-orange)]"
                 aria-hidden="true"

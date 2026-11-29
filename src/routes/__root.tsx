@@ -15,6 +15,7 @@ import appCss from "../styles.css?url";
 import { company } from "@/config/company";
 import { WhatsAppButton } from "@/components/ui/whatsapp-button";
 import { NavigationProgress } from "@/components/layout/NavigationProgress";
+import { SmoothScroll } from "@/components/layout/SmoothScroll";
 import { organizationGraph, siteUrl, siteLogo } from "@/config/schema";
 
 function NotFoundComponent() {
@@ -417,6 +418,7 @@ function RootComponent() {
     <QueryClientProvider client={queryClient}>
       <MotionConfig reducedMotion="user">
         <NavigationProgress />
+        <SmoothScroll />
         <Outlet />
 
         <WhatsAppButton

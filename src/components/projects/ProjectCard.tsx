@@ -33,11 +33,8 @@ export function ProjectCard({ project, index = 0 }: ProjectCardProps) {
 
         {/* Status Badge */}
         <div className="absolute top-3.5 right-3.5 z-10">
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-white/95 px-3 py-1 text-xs font-semibold tracking-wide text-[color:var(--color-brand-navy)] shadow-sm backdrop-blur-sm">
-            <span
-              className="h-2 w-2 rounded-full bg-emerald-500 animate-pulse"
-              aria-hidden="true"
-            />
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-white/95 px-3 py-1 text-xs font-semibold tracking-wide text-[color:var(--color-brand-navy)] shadow-sm">
+            <span className="h-2 w-2 rounded-full bg-emerald-500" aria-hidden="true" />
             {project.status === "ongoing"
               ? "Ongoing"
               : project.status === "completed"
@@ -48,7 +45,7 @@ export function ProjectCard({ project, index = 0 }: ProjectCardProps) {
 
         {/* Category Badge on Image */}
         <div className="absolute bottom-3 left-3.5 z-10">
-          <span className="inline-flex items-center gap-1.5 rounded-md bg-[color:var(--color-brand-navy)]/90 px-2.5 py-1 text-[11px] font-medium tracking-wider uppercase text-white backdrop-blur-sm">
+          <span className="inline-flex items-center gap-1.5 rounded-md bg-[color:var(--color-brand-navy)]/90 px-2.5 py-1 text-[11px] font-medium tracking-wider uppercase text-white">
             <Route className="h-3 w-3 text-[color:var(--color-brand-orange)]" aria-hidden="true" />
             {project.category}
           </span>

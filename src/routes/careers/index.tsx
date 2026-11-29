@@ -185,7 +185,7 @@ function CareersPage() {
                   />
                 </div>
                 {/* Floating Stat Pill */}
-                <div className="absolute -bottom-5 -left-4 hidden sm:flex items-center gap-3 rounded-xl border border-border/80 bg-white/95 px-4 py-3 shadow-[var(--shadow-soft)] backdrop-blur-md">
+                <div className="absolute -bottom-5 -left-4 hidden sm:flex items-center gap-3 rounded-xl border border-border/80 bg-white px-4 py-3 shadow-[var(--shadow-soft)]">
                   <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-emerald-50 text-emerald-600 font-bold">
                     100%
                   </div>
