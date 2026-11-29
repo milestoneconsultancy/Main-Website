@@ -48,7 +48,12 @@ export interface BlobSnapshot<T> {
 
 export async function readJson<T>(path: string, fallback: T): Promise<BlobSnapshot<T>> {
   const token = process.env.BLOB_READ_WRITE_TOKEN;
-  if (!token) throw new Error("Careers storage is not configured");
+  if (!token) {
+    // Local `vite dev` only: without a Blob token, serve the built-in seed data read-only
+    // so the careers pages can be previewed. Production builds never take this branch.
+    if (import.meta.env.DEV) return { value: fallback, etag: undefined, access: "public" };
+    throw new Error("Careers storage is not configured");
+  }
 
   // Step 1: Use head() to fetch canonical metadata, exact unquoted ETag, and access mode
   // bypassing any CDN cache to ensure we never operate with stale concurrency tokens.

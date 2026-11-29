@@ -92,7 +92,7 @@ const DEPARTMENTS: ("All" | JobDepartment)[] = [
 ];
 
 function CareersPage() {
-  const { jobs, error } = useCareersStore();
+  const { jobs, error, isLoading } = useCareersStore();
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedDept, setSelectedDept] = useState<"All" | JobDepartment>("All");
 
@@ -294,6 +294,22 @@ function CareersPage() {
                     </Link>
                   </Button>
                 </div>
+              </div>
+            ) : isLoading ? (
+              /* Placeholders while vacancies load, so "no open positions" never flashes first */
+              <div
+                className="grid grid-cols-1 md:grid-cols-2 gap-6"
+                role="status"
+                aria-label="Loading open positions"
+              >
+                {[0, 1, 2, 3].map((n) => (
+                  <div key={n} className="rounded-xl border border-border/80 bg-white p-6">
+                    <div className="skeleton h-6 w-2/3" />
+                    <div className="skeleton mt-3 h-4 w-1/3" />
+                    <div className="skeleton mt-6 h-16 w-full" />
+                    <div className="skeleton mt-6 h-9 w-32" />
+                  </div>
+                ))}
               </div>
             ) : filteredJobs.length > 0 ? (
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

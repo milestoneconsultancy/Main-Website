@@ -8,13 +8,13 @@ import {
   Scripts,
   type ErrorComponentProps,
 } from "@tanstack/react-router";
-import { useEffect, type ReactNode } from "react";
-import AOS from "aos";
-import "aos/dist/aos.css";
+import { type ReactNode } from "react";
+import { MotionConfig } from "motion/react";
 
 import appCss from "../styles.css?url";
 import { company } from "@/config/company";
 import { WhatsAppButton } from "@/components/ui/whatsapp-button";
+import { NavigationProgress } from "@/components/layout/NavigationProgress";
 import { organizationGraph, siteUrl, siteLogo } from "@/config/schema";
 
 function NotFoundComponent() {
@@ -410,26 +410,21 @@ function RootShell({ children }: { children: ReactNode }) {
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
 
-  useEffect(() => {
-    AOS.init({
-      duration: 800,
-      once: true,
-      offset: 80,
-      easing: "ease-out-cubic",
-      delay: 0,
-      disable: window.innerWidth < 768 ? true : false,
-    });
-  }, []);
-
+  // Scroll reveals are handled by Motion alone. (AOS used to run on the same elements,
+  // so each one waited on two animation systems; that double fade is gone.)
+  // reducedMotion="user" turns movement off for visitors who ask their device for less motion.
   return (
     <QueryClientProvider client={queryClient}>
-      <Outlet />
+      <MotionConfig reducedMotion="user">
+        <NavigationProgress />
+        <Outlet />
 
-      <WhatsAppButton
-        phoneNumber={company.contact.whatsappNumber}
-        message={company.contact.whatsappMessage}
-        position="bottom-right"
-      />
+        <WhatsAppButton
+          phoneNumber={company.contact.whatsappNumber}
+          message={company.contact.whatsappMessage}
+          position="bottom-right"
+        />
+      </MotionConfig>
     </QueryClientProvider>
   );
 }
