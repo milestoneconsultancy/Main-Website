@@ -14,6 +14,9 @@ import nandurBridgeImg from "@/assets/projects/nandur-bridge-jatra.jpg";
 import nandurBridgeOverpassImg from "@/assets/projects/nandur-bridge-overpass.jpg";
 import nandurBridgeEarthworkImg from "@/assets/projects/nandur-bridge-earthwork.jpg";
 
+// Schematic corridor map; add real site photographs to the gallery once available.
+import rtoTakliMapImg from "@/assets/projects/rto-takli-corridor-map.svg";
+
 export type ProjectStatus = "ongoing" | "completed" | "upcoming";
 
 export interface Project {
@@ -166,6 +169,39 @@ export const projects: Project[] = [
     ],
     heroImage: nandurBridgeImg,
     gallery: [nandurBridgeImg, nandurBridgeOverpassImg, nandurBridgeEarthworkImg],
+  },
+  {
+    id: "rto-peth-road-takli-stp-bridge",
+    slug: "rto-peth-road-takli-stp-bridge",
+    title:
+      "Development of Road from RTO Office Peth Road to Raj Sweet Chowk, Dindori Road to Ras Bihari School NH3 to Nilgiribagh Chowk to Takli STP Bridge",
+    category: "Highway & Urban Road Engineering",
+    location: "Nashik, Maharashtra",
+    status: "ongoing",
+    workType: "Urban Road Development",
+    authority: "Nashik Municipal Corporation (NMC)",
+    client: "Jay Shivaray Udyog LLP",
+    description:
+      "Project Management Consultancy for the development of a multi-junction urban road corridor in Nashik linking RTO Office Peth Road, Raj Sweet Chowk on Dindori Road, Ras Bihari School on NH3, Nilgiribagh Chowk and Takli STP Bridge.",
+    overview:
+      "This assignment covers the development of an extended urban road corridor across Nashik, connecting RTO Office on Peth Road through Raj Sweet Chowk on Dindori Road, Ras Bihari School on NH3 and Nilgiribagh Chowk up to the Takli STP Bridge. Appointed by Jay Shivaray Udyog LLP for this Nashik Municipal Corporation work, Milestone Consultancy provides end-to-end PMC services spanning planning, site supervision, QA/QC, billing and documentation, with a dedicated multidisciplinary team deployed on site.",
+    scope: [
+      "Project planning, scheduling, monthly work programme and billing target preparation",
+      "Site supervision and review of execution progress against the approved programme",
+      "Quality Assurance & Quality Control (QA/QC) with coordination and monitoring of material testing",
+      "Quantity verification, joint measurements, sub-contractor bill verification and RA bill / IPC review",
+      "Manpower, machinery and resource planning with progress and cost monitoring",
+      "Coordination with NMC, consultants, TUV and statutory authorities, including MoM and action-taken reports",
+      "Preparation of DPR, WPR, MPR, RFIs, NCRs, checklists and completion documentation",
+    ],
+    highlights: [
+      "Multi-Junction Corridor: Links Peth Road, Dindori Road, NH3, Nilgiribagh Chowk and Takli STP Bridge",
+      "Dedicated PMC Team: Project Manager, Billing, Quality, Planning and Documentation engineers with survey support",
+      "Comprehensive Oversight: Daily quality monitoring, survey verification of line, level and alignment",
+      "Client Engagement: Executed under Jay Shivaray Udyog LLP PMC appointment",
+    ],
+    heroImage: rtoTakliMapImg,
+    gallery: [rtoTakliMapImg],
   },
 ];
 
